@@ -21,7 +21,7 @@
     "date-fns": "^2.11.1",
     "final-form": "^4.19.1",
     "front-matter": "^3.1.0",
-    "glob": "^7.1.6",
+    "glob": "^14.0.0",
     "lodash": "^4.17.15",
     "normalizr": "^3.6.0",
     "prop-types": "^15.7.2",
